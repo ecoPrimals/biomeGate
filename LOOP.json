@@ -1,27 +1,13 @@
 {
-  "ts": "2026-12-06T14:45:08Z",
-  "wave": "footprint-osint-unify-inject",
-  "path": "eastGate \u2192 GitHub sporeGarden/footPrint e712e64 \u2192 Willis stamp \u2192 biomeGate host",
+  "ts": "2026-12-06T14:51:11Z",
+  "wave": "satisfactory-cad-live",
   "footPrint": {
-    "commit": "e712e645ab4aa74578e549e2c1f819a1f8a3f1c9",
-    "bundle": "assets/index-BRZAwdcr.js",
+    "commit": "4ed4e54",
+    "bundle": "assets/index-CjJBy22H.js",
+    "plate": "satisfactory-cad.geojson",
     "github": "https://github.com/sporeGarden/footPrint",
-    "forgejo": "forgejo:ecoPrimals/footPrint",
-    "willis": "https://footprint.primals.eco (gaia-hud :8095 dist/client)",
-    "biomeGate": "http://192.168.4.114:8096/gardens/proto/footPrint/dist/client/"
+    "biomeGate": "http://192.168.4.114:8096/gardens/proto/footPrint/dist/client/",
+    "willis": "https://footprint.primals.eco/"
   },
-  "parent": {
-    "commit": "8d9254d",
-    "forgejo": "forgejo:gaia/ecoPrimals (pushed)",
-    "github_protoKarya_ecoPrimals": "ARCHIVED read-only \u2014 absorb FootPrint via sporeGarden + this LOOP"
-  },
-  "plates": [
-    "wikipedia-deep-well",
-    "human-ages",
-    "one-water-cycle",
-    "live-rivers",
-    "constellations-myth",
-    "deep-time-earth"
-  ],
-  "law": "OSINT UP \u00b7 house PRIVATE \u00b7 northGate pulls GitHub \u00b7 biomeGate hosts"
+  "law": "Satisfactory roads\u00b7cars\u00b7buildings ON TOP of FootPrint \u2014 live"
 }
