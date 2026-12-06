@@ -1,37 +1,27 @@
 {
-  "loop": "biomegate \u2192 desk \u2192 Willis \u2192 GitHub \u2192 desk",
-  "stamp": "2026-12-06T13:53:29Z",
-  "status": "CLOSED",
-  "repo": "https://github.com/ecoPrimals/biomeGate",
-  "willis": "/opt/Gaia/gates/biomegate",
-  "willis_from_github": "/opt/Gaia/gates/biomegate-from-github",
-  "desk": "gates/biomegate",
-  "roundtrip": "gates/biomegate-roundtrip",
-  "metal_services": [
-    "beardog",
-    "songbird",
-    "nestgate",
-    "squirrel",
-    "toadstool",
-    "loamspine",
-    "rhizocrypt",
-    "sweetgrass",
-    "ollama"
+  "ts": "2026-12-06T14:45:08Z",
+  "wave": "footprint-osint-unify-inject",
+  "path": "eastGate \u2192 GitHub sporeGarden/footPrint e712e64 \u2192 Willis stamp \u2192 biomeGate host",
+  "footPrint": {
+    "commit": "e712e645ab4aa74578e549e2c1f819a1f8a3f1c9",
+    "bundle": "assets/index-BRZAwdcr.js",
+    "github": "https://github.com/sporeGarden/footPrint",
+    "forgejo": "forgejo:ecoPrimals/footPrint",
+    "willis": "https://footprint.primals.eco (gaia-hud :8095 dist/client)",
+    "biomeGate": "http://192.168.4.114:8096/gardens/proto/footPrint/dist/client/"
+  },
+  "parent": {
+    "commit": "8d9254d",
+    "forgejo": "forgejo:gaia/ecoPrimals (pushed)",
+    "github_protoKarya_ecoPrimals": "ARCHIVED read-only \u2014 absorb FootPrint via sporeGarden + this LOOP"
+  },
+  "plates": [
+    "wikipedia-deep-well",
+    "human-ages",
+    "one-water-cycle",
+    "live-rivers",
+    "constellations-myth",
+    "deep-time-earth"
   ],
-  "all_active": true,
-  "nucleus": [
-    "beardog",
-    "songbird",
-    "nestgate",
-    "squirrel",
-    "toadstool",
-    "ollama"
-  ],
-  "foundation": [
-    "loamspine",
-    "rhizocrypt",
-    "sweetgrass"
-  ],
-  "primals_n": 16,
-  "publish": "https://github.com/ecoPrimals/biomeGate"
+  "law": "OSINT UP \u00b7 house PRIVATE \u00b7 northGate pulls GitHub \u00b7 biomeGate hosts"
 }
