@@ -1,0 +1,9 @@
+{
+  "loop": "biomegate → desk → Willis → GitHub → desk",
+  "stamp": "2026-12-06T13:50:00Z",
+  "status": "executing",
+  "repo": "https://github.com/ecoPrimals/biomeGate",
+  "willis": "/opt/Gaia/gates/biomegate",
+  "desk": "gates/biomegate",
+  "metal": "/opt/biomeOS + /opt/Gaia"
+}

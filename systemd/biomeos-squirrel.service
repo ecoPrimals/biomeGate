@@ -1,0 +1,14 @@
+[Unit]
+Description=biomeOS squirrel
+After=network.target biomeos-beardog.service
+[Service]
+Type=simple
+Environment=FAMILY_ID=biomegate
+Environment=BIOMEOS_SOCKET_DIR=/run/biomeos
+Environment=BIOMEOS_ROOT=/opt/biomeOS
+ExecStartPre=/bin/mkdir -p /run/biomeos
+ExecStart=/opt/biomeOS/primals/squirrel server
+Restart=always
+RestartSec=3
+[Install]
+WantedBy=multi-user.target

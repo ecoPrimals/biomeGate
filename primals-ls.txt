@@ -1,0 +1,19 @@
+total 93662
+drwxr-xr-x 2 root root       18 Dec  6 08:51 .
+drwxr-xr-x 7 root root       13 Dec  5 07:56 ..
+-rwxr-xr-x 1 root root  5481936 Dec  6 08:51 barracuda
+-rwxr-xr-x 1 root root  8884352 Dec  6 08:52 beardog
+-rwxr-xr-x 1 root root 10782496 Dec  6 08:52 bingocube
+-rwxr-xr-x 1 root root 22741512 Dec  6 08:52 biomeos
+-rwxr-xr-x 1 root root  7996800 Dec  6 08:51 coralreef
+-rwxr-xr-x 1 root root  5121296 Dec  6 08:52 loamspine
+-rwxr-xr-x 1 root root  9154640 Dec  6 08:52 nestgate
+-rwxr-xr-x 1 root root 20074688 Dec  6 08:52 petaltongue
+-rwxr-xr-x 1 root root  8090320 Dec  6 08:52 rhizocrypt
+-rwxr-xr-x 1 root root  3453256 Dec  6 08:51 skunkbat
+-rwxr-xr-x 1 root root 25591440 Dec  6 08:52 songbird
+-rwxr-xr-x 1 root root  3341960 Dec  6 08:52 sourdough
+-rwxr-xr-x 1 root root  4670664 Dec  6 08:52 squirrel
+-rwxr-xr-x 1 root root  2648592 Dec  6 08:52 swarmvine
+-rwxr-xr-x 1 root root 12670624 Dec  6 08:52 sweetgrass
+-rwxr-xr-x 1 root root 13267120 Dec  6 08:52 toadstool
